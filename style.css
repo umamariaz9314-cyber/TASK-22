@@ -1,0 +1,213 @@
+body{
+    height: 100vh;
+    width: 98%;
+}
+.firstcontainer{
+    height: 600px;
+    width: 100%;
+    display: flex;
+}
+.leftcontainer{
+    width: 50%;
+    height: 600px;
+}
+.logocontainer{
+    height: 250px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.logocontainer img{
+    height: 158px;
+    margin-top: 100px;
+    margin-bottom: 0;
+}
+.textcontainer{
+    text-align: center;
+    height: 60px;
+}
+.textcontainer h1{
+    font-family: 'Poppins', sans-serif;
+    font-size: 25px;
+    word-spacing: 14px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.para{
+    color: rgb(108, 107, 107);
+    font-family: 'Poppins', sans-serif;
+    font-size: 25px;
+    margin-top: 0;
+}
+.topbutton{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.playstore{
+     display: flex;
+    justify-content: center;
+    height: 75px;
+    gap: 25px;
+    margin-top: 65px;
+}
+.appstore{
+     display: flex;
+    justify-content: center;
+    height: 85px;
+    gap: 25px;
+    margin-top: 65px;
+}
+.rightcontainer{
+    height: 600px;
+}
+.rightcontainer img{
+    height: 550px;
+    margin-left: 0;
+    margin-top: 50px;
+}
+.secondcontainer{
+    height: 1000px;
+    width: 100%;
+display: flex;
+}
+.Sleftcontainer{
+    height: 1000px;
+    width: 50%;
+}
+.Sleftcontainer img{
+    height: 600px;
+    margin-top: 0;
+    margin-left: 40px;
+    display: flex;
+}
+.message{
+    margin-top: 100px;
+    text-align: center;
+}
+.message h1{
+    font-size: 30px;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 10px;
+    margin-left: 110px;
+}
+.message p{
+    margin-top: 0;
+    margin-left: 110px;
+    font-size: 30px;
+    font-family: 'Poppins', sans-serif;
+    color: rgb(108, 107, 107);
+}
+.Srightcontainer{
+    height: 1000px;
+    width: 50%;
+}
+.Srightcontainer img{
+    height: 600px;
+    margin-top:150px;
+    margin-right: 40px;
+    display: flex;
+}
+.channel{
+    margin-bottom: 0;
+    margin-top: 150px;
+    text-align: center;
+}
+.channel h1{
+    font-size: 30px;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 10px;
+    margin-right: 110px;
+}
+.channel p{
+    margin-top: 0;
+    margin-right: 110px;
+    font-size: 30px;
+    font-family: 'Poppins', sans-serif;
+    color: rgb(108, 107, 107);
+}
+.thirdcontainer{
+    height: 700px;
+    width: 100%;
+    display: flex;
+}
+.Tleftcontainer{
+    height: 700px;
+    width: 50%;
+}
+.Tleftcontainer img{
+    height: 700px;
+    margin-left: 50px;
+}
+.Trightcontainer{
+    height: 700px;
+    width: 50%;
+}
+.Trightcontainer img{
+    width: 100%;
+    margin-top: 100px;
+}
+.future h1{
+    margin-top: 100px;
+    font-size: 30px;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 10px;
+    margin-left: 100px;
+}
+.future p{
+    margin-top: 0;
+   margin-left: 100px;
+    font-size: 30px;
+    font-family: 'Poppins', sans-serif;
+    color: rgb(108, 107, 107);
+}
+.future{
+    margin-bottom: 0;
+    margin-top: 150px;
+    text-align: center;
+}
+.fourthcontainer{
+    height: 500px;
+    width: 100%;
+}
+.download{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 30px;
+}
+.bottombutton{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.playstore1{
+     display: flex;
+    justify-content: center;
+    height: 55px;
+    gap: 13px;
+}
+.appstore2{
+     display: flex;
+    justify-content: center;
+    height: 65px;
+    gap: 15px;
+}
+.contact{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 23px;
+}
+.contact a{
+    text-decoration: none;
+}
+.peratude{
+    display: flex;
+    justify-content: center;
+}
+.peratude img{
+    height: 110px;
+}
